@@ -1,0 +1,18 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.header {
+  padding: 1.25rem 1.5rem 0;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-dark-navy);
+  border-bottom: 3px solid var(--color-accent-yellow);
+  display: inline-block;
+  padding-bottom: 0.4rem;
+}
